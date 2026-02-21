@@ -1,0 +1,6 @@
+com\orangehrm\pages\LocationsPage.class
+com\orangehrm\pages\DashboardPage.class
+com\orangehrm\pages\LoginPage.class
+com\orangehrm\pages\JobCategoriesPage.class
+com\orangehrm\pages\SkillsPage.class
+com\orangehrm\utils\ExcelUtils.class
